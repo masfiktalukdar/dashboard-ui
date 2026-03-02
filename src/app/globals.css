@@ -1,26 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font: "Inter", "Segoe UI", sans-serif;
+  --shadow-card: 0 1px 6px rgba(0, 0, 0, 0.06), 0 2px 14px rgba(0, 0, 0, 0.04);
+  --radius-card: 12px;
+  --bg-page: #f0f2f5;
+  --nav-dark: #1a2540;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font);
+  background-color: var(--bg-page);
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+}
+
+/* ── Scrollbars ── */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* ── Stat card gradients ── */
+.sc-campus {
+  background: linear-gradient(135deg, #f5a623, #f77f00);
+}
+
+.sc-student {
+  background: linear-gradient(135deg, #4f78e4, #2d58c8);
+}
+
+.sc-teacher {
+  background: linear-gradient(135deg, #3ecfdf, #1fafbf);
+}
+
+.sc-staff {
+  background: linear-gradient(135deg, #2b3a57, #1a2540);
+}
+
+.sc-scholarship {
+  background: linear-gradient(135deg, #8B5CF6, #6d3fd8);
+}
+
+.sc-expense {
+  background: linear-gradient(135deg, #9333ea, #7c25d4);
+}
+
+.sc-revenue {
+  background: linear-gradient(135deg, #84cc16, #5f9b0a);
+}
+
+.card {
+  background: #ffffff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid #eef0f4;
+}
+
+.legend-dot {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.legend-dot span:first-child {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .dashboard-grid>div:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 18px;
+  }
+
+  .dashboard-grid>div:first-child {
+    grid-column: auto;
+  }
+}
+
+@media (min-width: 1280px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 300px 280px;
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 320px 300px;
+    gap: 22px;
+  }
 }

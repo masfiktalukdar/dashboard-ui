@@ -1,0 +1,73 @@
+{
+  "stats": {
+    "totalCampus":      { "value": "05",    "change": "2 this year" },
+    "totalStudent":     { "value": "8,000", "change": "200 this year" },
+    "totalTeacher":     { "value": "250",   "change": "200 this year" },
+    "totalStaff":       { "value": "250",   "change": "200 this year" },
+    "totalScholarship": { "value": "150",   "change": "12 this month" },
+    "totalExpense":     { "value": "5.9Cr", "change": "5% this month" },
+    "totalRevenue":     { "value": "৳6.5Cr","change": "8.2% from last year" }
+  },
+  "earnings": {
+    "months":  ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+    "income":  [80000,95000,115000,130000,155000,175000,160000,190000,137000,145000,120000,140000],
+    "expense": [60000,75000,85000,95000,100000,115000,110000,130000,100000,110000,90000,105000]
+  },
+  "attendance": {
+    "present": 80,
+    "absent":  20,
+    "date":    "Apr 2025",
+    "type":    "Student"
+  },
+  "feeStatus": {
+    "paid":    1335,
+    "total":   4366,
+    "overdue": 208,
+    "period":  "Annual"
+  },
+  "students": {
+    "boys":       53,
+    "girls":      47,
+    "boysCount":  3178,
+    "girlsCount": 2731
+  },
+  "feesManagement": {
+    "paid":    58,
+    "pending": 40,
+    "overdue": 2,
+    "total":   60,
+    "period":  "November 2025"
+  },
+  "quickStats": {
+    "enrollmentRate":   "94.2%",
+    "staffRetention":   "87.5%",
+    "budgetUtilization":"76.8%",
+    "facilityUsage":    "82.3%"
+  },
+  "recentActivities": [
+    { "title":"New student enrollment",       "subtitle":"Springfield Elementary", "time":"2 hours ago",  "type":"student"  },
+    { "title":"Budget approved",              "subtitle":"University of Dhaka",    "time":"4 hours ago",  "type":"finance"  },
+    { "title":"Staff meeting scheduled",      "subtitle":"Police Line High school and College", "time":"6 hours ago", "type":"staff" },
+    { "title":"Facility maintenance completed","subtitle":"Tech Land Institute",   "time":"6 hours ago",  "type":"facility" }
+  ],
+  "institutions": [
+    { "name":"Milestone Uttara campus",        "type":"Bangla medium",   "students":2,"staff":1,"revenue":1600000,"status":"Active" },
+    { "name":"Milestone Diabari campus",       "type":"English medium",  "students":1,"staff":1,"revenue":300000, "status":"Active" },
+    { "name":"Milestone Bashundhara campus",   "type":"Bangla medium",   "students":2,"staff":2,"revenue":1000000,"status":"Active" },
+    { "name":"Milestone Rajokhi campus",       "type":"Bangla medium",   "students":2,"staff":2,"revenue":9000000,"status":"Active" },
+    { "name":"Milestone Uttara North campus",  "type":"Bangla medium",   "students":1,"staff":1,"revenue":600000, "status":"Active" },
+    { "name":"Milestone Uttara South campus",  "type":"Bangla medium",   "students":1,"staff":1,"revenue":900000, "status":"Active" }
+  ],
+  "notices": [
+    { "title":"Sports Day Announcement", "description":"The 10th Annual Sports Day will be held on May 10, 2026. Mark your calendar!" },
+    { "title":"Summer Break Start Date", "description":"Summer break begins on May 26, 2026. Have a wonderful holiday!" }
+  ],
+  "examResults": [
+    { "rollNo":1,"name":"Arfan khan","campus":"Campus","department":"Department","class":"Class","subject":"Subject","examType":"Exam type","date":"12-10-2025","marks":"Marks","result":"A+" },
+    { "rollNo":1,"name":"Arfan khan","campus":"Campus","department":"Department","class":"Class","subject":"Subject","examType":"Exam type","date":"12-10-2025","marks":"Marks","result":"A+" },
+    { "rollNo":1,"name":"Arfan khan","campus":"Campus","department":"Department","class":"Class","subject":"Subject","examType":"Exam type","date":"13-10-2025","marks":"Marks","result":"A+" },
+    { "rollNo":1,"name":"Arfan khan","campus":"Campus","department":"Department","class":"Class","subject":"Subject","examType":"Exam type","date":"13-10-2025","marks":"Marks","result":"A+" },
+    { "rollNo":1,"name":"Arfan khan","campus":"Campus","department":"Department","class":"Class","subject":"Subject","examType":"Exam type","date":"14-10-2025","marks":"Marks","result":"A+" },
+    { "rollNo":1,"name":"Arfan khan","campus":"Campus","department":"Department","class":"Class","subject":"Subject","examType":"Exam type","date":"14-10-2025","marks":"Marks","result":"A+" }
+  ]
+}
